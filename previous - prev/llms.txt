@@ -1,0 +1,32 @@
+# Legal & Ethics Ventures Institute
+
+> A remote-first legal and ethics ventures institute by FloLabs Innovations Group. Not a law school, a clinic or a bootcamp: students, career changers, international learners and innovators gain hands-on experience in law, AI and ethics by working on real projects.
+
+## What we offer
+
+- Hands-on experience on multiple real projects, from idea to prototype to deployment
+- Practical work with AI tools, legal tech and ethical frameworks
+- Remote first, open to the world
+- Applications for 2026 are open
+
+## Who it is for
+
+Students, career changers, international learners and innovators who want to move from textbooks to real-world impact.
+
+## Projects
+
+- CAIPO: a wearable AI assistant, worn as a necklace or clip, that gives real-time, context-aware guidance.
+- Legal Buddy: a legal support system that gives structured, accessible legal guidance through a dedicated buddy model.
+- Experiential Ventures Pipeline: turns legal and ethics research into real-world projects, from idea to prototype to deployment.
+- Ethics and Legal Framework Research: research on the rules that guide law, AI and emerging technologies, including AI governance and data privacy.
+- Humanoid robot project: a modular humanoid robot for service environments.
+
+## Internships
+
+FloLabs Innovations Group offers remote internship positions with flexible schedules, live and recorded sessions, and hands-on experience in AI and technology projects.
+
+## Links
+
+- [Homepage](https://www.legalethicsventuresinstitute.com/)
+- [FloLabs Innovations Group on LinkedIn](https://www.linkedin.com/company/flolabs-innovation/)
+- [FloLabs Innovations Group on YouTube](https://www.youtube.com/@flolabsinnovation)
